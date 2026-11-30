@@ -4,7 +4,7 @@ import predict
 
 iris = load_iris()
 
-st.title("Iris Species Prediction")
+st.title("My amazing website")
 st.write("Enter the measurments of an iris flower")
 
 sepal_length = st.number_input("Sepal length (cm)")
